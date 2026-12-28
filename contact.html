@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact et échanges — Alain Bertrand</title>
+  <meta name="description" content="Contacter Alain Bertrand, auteur du Testament d’Azénor et de Là où le vent nous pousse.">
+  <link rel="canonical" href="https://azenor.org/contact.html">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #000; color: #f0f0f0; font: 1rem/1.6 system-ui, sans-serif; color-scheme: dark; }
+    header, main { width: min(100% - 2rem, 760px); margin: auto; }
+    header { padding: 1.25rem 0; border-bottom: 1px solid #383838; }
+    .returns { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+    .return, .btn-send { border: 1px solid #e29a50; border-radius: .35rem; padding: .55rem .85rem; font: inherit; }
+    .return { background: #000; color: #f1a85d; text-decoration: none; }
+    .return[href]:hover, .btn-send:hover { background: #ffd2a5; color: #111; }
+    .return:disabled { border-color: #606060; color: #adadad; }
+    :focus-visible { outline: 2px solid #ffc487; outline-offset: 3px; }
+    main { padding: 2rem 0 3rem; }
+    h1 { font: 700 clamp(1.8rem, 5vw, 2.7rem)/1.2 Georgia, serif; text-align: center; color: #f1a85d; margin: 0 0 1.6rem; }
+    .author-portrait { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 1.5rem; }
+    .covers { display: grid; grid-template-columns: repeat(2, minmax(0, 170px)); justify-content: center; gap: clamp(.85rem, 4vw, 2rem); margin: 0 auto 2rem; }
+    .covers figure { margin: 0; text-align: center; }
+    .covers img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
+    .bio-intro { color: #f1a85d; margin: 0 0 1.75rem; }
+    .form-invitation { margin-top: 2rem; font-style: italic; }
+    .author-bio li + li { margin-top: .55rem; }
+    .contact-form { margin-top: 1.4rem; border: 1px solid #383838; border-radius: .75rem; padding: clamp(1rem, 4vw, 1.4rem); }
+    .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+    .field { margin-bottom: 1rem; }
+    .field label { display: block; margin-bottom: .35rem; }
+    .field input, .field select, .field textarea { width: 100%; padding: .65rem .75rem; border: 1px solid #666; border-radius: .4rem; background: #000; color: inherit; font: inherit; }
+    .field textarea { min-height: 10rem; resize: vertical; }
+    .btn-send { background: #f1a85d; color: #111; font-weight: 650; cursor: pointer; }
+    @media (max-width: 520px) { .row { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="returns" aria-label="Sites des romans">
+      <a class="return" href="index.html">Le Testament d’Azénor</a>
+      <!-- Remplacer le bouton désactivé par un lien dès que l’adresse sera connue. -->
+      <button class="return" type="button" disabled>Là où le vent nous pousse</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact &amp; échanges</h1>
+    <img class="author-portrait" src="images/personnages/alain.jpg" alt="Portrait d’Alain Bertrand" width="150" height="150">
+    <p class="bio-intro"><strong>Alain Bertrand</strong>, né à Brest en 1960, est architecte et urbaniste de formation. Passionné par l’histoire de la Bretagne et la civilisation celtique, il vit dans le Finistère et se consacre aujourd’hui à l’écriture.</p>
+    <div class="covers">
+      <figure>
+        <img src="images/accueil/couverture.jpg" alt="Couverture du Testament d’Azénor">
+      </figure>
+      <figure>
+        <img src="images/accueil/laoulevent.jpg" alt="Couverture de Là où le vent nous pousse">
+      </figure>
+    </div>
+    <section class="author-bio" aria-label="L’auteur et ses romans">
+      <p>Il a aujourd’hui publié deux romans aux éditions L’Harmattan :</p>
+      <ul>
+        <li><strong><em>Le Testament d’Azénor</em></strong> (2026), une épopée du VIᵉ siècle entre Bretagne et Irlande, au croisement de l’histoire et de la légende.</li>
+        <li><strong><em>Là où le vent nous pousse</em></strong> (2027), une saga familiale dans laquelle les choix faits sous l’Occupation mettent à l’épreuve les liens d’une famille bretonne.</li>
+      </ul>
+      <p class="form-invitation">Vous pouvez utiliser ce formulaire pour poser une question sur l’un des deux romans ou sur ses sources, proposer une rencontre ou partager vos impressions de lecture.</p>
+    </section>
+    <section aria-label="Formulaire de contact" class="contact-form">
+<form action="https://formspree.io/f/mojawlpd" method="POST">
+<!-- anti-spam (champ invisible) -->
+<input autocomplete="off" name="website" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;" tabindex="-1" type="text"/>
+<!-- Formspree options -->
+<input type="hidden" name="_subject" value="Message de la page contact d’Alain Bertrand"/>
+
+<div class="row">
+<div class="field">
+<label for="name">Nom</label>
+<input id="name" name="name" required="" type="text"/>
+</div>
+<div class="field">
+<label for="email">Adresse e-mail</label>
+<input id="email" name="email" required="" type="email"/>
+</div>
+</div>
+<div class="field">
+<label for="subject">Objet</label>
+<select id="subject" name="subject">
+<option value="Question sur le livre">Question sur le livre</option>
+<option value="Sources / références">Sources / références</option>
+<option value="Rencontre / intervention">Rencontre / intervention</option>
+<option value="Retour de lecture">Retour de lecture</option>
+<option value="Autre">Autre</option>
+</select>
+</div>
+<div class="field">
+<label for="message">Message</label>
+<textarea id="message" name="message" required=""></textarea>
+</div>
+<div class="submit-row">
+<button class="btn-send" type="submit">Envoyer</button>
+</div>
+</form>
+</section>
+  </main>
+</body>
+</html>
